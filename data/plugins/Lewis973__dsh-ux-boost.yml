@@ -1,7 +1,1 @@
-url: https://github.com/Lewis973/dsh-ux-boost
-name: Lewis973/dsh-ux-boost
-category: ui
-description:
-  en: DSH UX plugin that appends your global AGENTS.md constraints to every message without duplicating DSH's own injection, manages left-sidebar panel pins across restarts, adds a permanent session delete action to the sidebar session menu, and folds chosen settings entries.
-  zh: DSH 体验优化插件：全局约束提醒（DSH 已内置注入时自动跳过、不占额外 token）、侧栏置顶管理、会话永久删除、设置页折叠（可逐个选择折叠项）。
-tarball: https://github.com/Lewis973/dsh-ux-boost/releases/download/v1.0.1/local-dsh-ux-boost-1.0.1.tgz
+url: https://github.com/Lewis973/dsh-ux-boost\nname: Lewis973/dsh-ux-boost\ncategory: ui\ndescription:\n  en: DSH UX plugin that merges same-name model rows across providers with hover channel switching, folds settings with a selectable default-open section, adds a lightweight session delete card, sidebar pin management and global AGENTS.md reminders, and bundles the HarnessMM core for guarded tool-decision reuse and protected recursive self-improvement.\n  zh: DSH 浣撻獙浼樺寲鎻掍欢锛氭ā鍨嬫笭閬撳悎骞讹紙鍚屽悕妯″瀷骞舵垚涓€琛屻€佹偓鍋滃垏鎹㈡笭閬擄級銆佽缃〉鎶樺彔锛堝彲閫夐粯璁ゆ墦寮€椤癸級銆佷細璇濇案涔呭垹闄わ紙杞婚噺纭鍗＄墖锛夈€佷晶鏍忕疆椤剁鐞嗐€佸叏灞€绾︽潫鎻愰啋锛屽苟鍐呯疆 HarnessMM 鏍稿績锛堝彈瀹堝崼鐨勫伐鍏峰喅绛栧鐢ㄣ€佸彈淇濇姢鐨勯€掑綊鑷垜鏀硅繘锛夈€俓ntarball: https://github.com/Lewis973/dsh-ux-boost/releases/download/v1.2.1/local-dsh-ux-boost-1.2.1.tgz\n
